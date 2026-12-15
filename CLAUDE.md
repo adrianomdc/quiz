@@ -4,7 +4,7 @@ Vídeos verticais de **quiz bíblico** para o TikTok. Cada vídeo: chamada ("Ol�
 
 ## Agenda e conta
 - **1 quiz por dia, às 19:00** (horário de Brasília) — 7 por semana (pedido do usuário em 15/12/2026). Datas especiais (Natal, Páscoa) ganham quiz temático.
-- Conta do TikTok e canal no Buffer: **a definir** (o usuário vai criar). Até lá, nada vai pro Buffer.
+- Conta do TikTok: **@sabe.da.biblia** ("Sabe da Bíblia? | Quiz diário"; foto em `marca/perfil.png`). Canal no Buffer: **a conectar** — até lá, nada vai pro Buffer.
 
 ## Como é feito
 - `video.py`: desenho, animação, voz (cache em `~/.cache/quiz/voz`), música, render. `render(perguntas, saida, work, amostra)`.
