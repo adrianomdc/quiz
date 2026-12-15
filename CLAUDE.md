@@ -3,7 +3,8 @@
 Vídeos verticais de **quiz bíblico** para o TikTok. Cada vídeo: chamada ("Olá! Vamos testar seus conhecimentos bíblicos? Serão apenas 5 perguntas."), **5 perguntas** — 2 fáceis, 2 médias, 1 difícil, nessa ordem —, cada uma com **4 alternativas** e **contagem de 5 s**; ao fim da contagem a certa fica verde e a narradora a anuncia. Fecho: "Quantas você acertou? Comenta aqui embaixo, e segue pra mais quiz!". Narradora `pf_dora` (Kokoro) lê tudo o que aparece; música e efeitos são sintetizados no código (originais). ~90–100 s por vídeo (o usuário aprovou ler as 4 alternativas em 15/12/2026).
 
 ## Agenda e conta
-- **A definir com o usuário**: conta do TikTok, canal no Buffer e quantos vídeos por semana/horários. Até lá, `data=None` nos quizzes e nada vai pro Buffer.
+- **1 quiz por dia, às 19:00** (horário de Brasília) — 7 por semana (pedido do usuário em 15/12/2026). Datas especiais (Natal, Páscoa) ganham quiz temático.
+- Conta do TikTok e canal no Buffer: **a definir** (o usuário vai criar). Até lá, nada vai pro Buffer.
 
 ## Como é feito
 - `video.py`: desenho, animação, voz (cache em `~/.cache/quiz/voz`), música, render. `render(perguntas, saida, work, amostra)`.
