@@ -2,26 +2,26 @@
 # Pergunta: (nível, texto, [A, B, C, D], índice da certa 0–3, referência bíblica). Varie a letra certa entre as perguntas.
 
 QUIZZES = [
-    dict(slug='quiz-008', data='2026-12-28 19:00', titulo='Pouca gente acerta a QUINTA! 📖', perguntas=[
-        ('FÁCIL', 'Quem era o pai de Isaque?', ['Jacó', 'Abraão', 'Moisés', 'Noé'], 1, 'Gênesis 21:3'),
-        ('FÁCIL', 'Em que cidade Jesus cresceu?', ['Belém', 'Jericó', 'Nazaré', 'Roma'], 2, 'Lucas 2:39'),
-        ('MÉDIA', 'Quantos filhos homens Jacó teve?', ['7', '10', '15', '12'], 3, 'Gênesis 35:22'),
-        ('MÉDIA', 'Qual apóstolo só creu na ressurreição depois de ver Jesus?', ['Tomé', 'Pedro', 'Tiago', 'Filipe'], 0, 'João 20:25'),
-        ('DIFÍCIL', 'Qual era o nome da esposa de Moisés?', ['Miriã', 'Zípora', 'Débora', 'Raabe'], 1, 'Êxodo 2:21'),
+    dict(slug='quiz-016', data='2026-12-28 19:00', titulo='Só os FORTES na fé acertam! 💪', perguntas=[
+        ('FÁCIL', 'Qual livro vem logo depois de Gênesis?', ['Levítico', 'Êxodo', 'Números', 'Josué'], 1, 'Êxodo 1:1'),
+        ('FÁCIL', 'Em que lugar Jesus foi crucificado?', ['Getsêmani', 'Betânia', 'Gólgota', 'Nazaré'], 2, 'Mateus 27:33'),
+        ('MÉDIA', 'Quantos amigos de Daniel foram lançados na fornalha?', ['3 amigos', '2 amigos', '4 amigos', '7 amigos'], 0, 'Daniel 3:23'),
+        ('MÉDIA', 'Quem era o pai do rei Salomão?', ['Saul', 'Jessé', 'Natã', 'Davi'], 3, '2 Samuel 12:24'),
+        ('DIFÍCIL', 'Que juiz venceu os midianitas com só 300 homens?', ['Sansão', 'Gideão', 'Jefté', 'Baraque'], 1, 'Juízes 7:7'),
     ]),
-    dict(slug='quiz-009', data='2026-12-29 19:00', titulo='Desafio: 5 perguntas, 5 SEGUNDOS cada! ⏱️', perguntas=[
-        ('FÁCIL', 'Qual rei pediu sabedoria a Deus?', ['Saul', 'Davi', 'Salomão', 'Josias'], 2, '1 Reis 3:9'),
-        ('FÁCIL', 'Quantos apóstolos Jesus escolheu?', ['7', '12', '3', '70'], 1, 'Lucas 6:13'),
-        ('MÉDIA', 'Que animal falou com o profeta Balaão?', ['Uma jumenta', 'Uma serpente', 'Um corvo', 'Um leão'], 0, 'Números 22:28'),
-        ('MÉDIA', 'Qual anjo anunciou a Maria que ela seria mãe de Jesus?', ['Miguel', 'Rafael', 'Uriel', 'Gabriel'], 3, 'Lucas 1:26'),
-        ('DIFÍCIL', 'Qual era o nome do pai de Abraão?', ['Naor', 'Terá', 'Harã', 'Sem'], 1, 'Gênesis 11:26'),
+    dict(slug='quiz-017', data='2026-12-29 19:00', titulo='Tem 5 SEGUNDOS pra responder! ⏱️', perguntas=[
+        ('FÁCIL', 'Que ave voltou para a arca com uma folha de oliveira?', ['Corvo', 'Águia', 'Pomba', 'Pardal'], 2, 'Gênesis 8:11'),
+        ('FÁCIL', 'Qual era o nome do marido de Maria, mãe de Jesus?', ['José', 'Zacarias', 'Simeão', 'Pedro'], 0, 'Mateus 1:16'),
+        ('MÉDIA', 'Quantas vezes Naamã mergulhou no rio Jordão?', ['3 vezes', '5 vezes', '12 vezes', '7 vezes'], 3, '2 Reis 5:14'),
+        ('MÉDIA', 'Qual era a profissão de Lucas?', ['Pescador', 'Médico', 'Soldado', 'Escriba'], 1, 'Colossenses 4:14'),
+        ('DIFÍCIL', 'Qual era o nome da mãe de Timóteo?', ['Lóide', 'Eunice', 'Lídia', 'Priscila'], 1, '2 Timóteo 1:5'),
     ]),
-    dict(slug='quiz-010', data='2026-12-30 19:00', titulo='Você sabe MAIS que a média? 📖', perguntas=[
-        ('FÁCIL', 'O que caiu do céu para alimentar o povo no deserto?', ['Pão de trigo', 'Maná', 'Frutas', 'Peixes'], 1, 'Êxodo 16:31'),
-        ('FÁCIL', 'Em que dia da criação Deus descansou?', ['Primeiro dia', 'Terceiro dia', 'Sexto dia', 'Sétimo dia'], 3, 'Gênesis 2:2'),
-        ('MÉDIA', 'Que rainha intercedeu pelo seu povo diante do rei Assuero?', ['Ester', 'Jezabel', 'Vasti', 'Rute'], 0, 'Ester 8:3'),
-        ('MÉDIA', 'Qual profeta foi alimentado por corvos?', ['Eliseu', 'Elias', 'Samuel', 'Natã'], 1, '1 Reis 17:6'),
-        ('DIFÍCIL', 'Em que monte Moisés recebeu as tábuas da lei?', ['Sião', 'Carmelo', 'Sinai', 'Oliveiras'], 2, 'Êxodo 31:18'),
+    dict(slug='quiz-018', data='2026-12-30 19:00', titulo='Prove que você conhece a BÍBLIA! 📖', perguntas=[
+        ('FÁCIL', 'Qual é o primeiro livro do Novo Testamento?', ['Marcos', 'Lucas', 'Mateus', 'João'], 2, 'Mateus 1:1'),
+        ('FÁCIL', 'Quem era o pai de Jacó?', ['Abraão', 'Isaque', 'Labão', 'Ló'], 1, 'Gênesis 25:26'),
+        ('MÉDIA', 'Qual era o nome do irmão gêmeo de Jacó?', ['Esaú', 'Benjamim', 'Rúben', 'Judá'], 0, 'Gênesis 25:25'),
+        ('MÉDIA', 'Paulo viu uma luz do céu a caminho de que cidade?', ['Roma', 'Antioquia', 'Jerusalém', 'Damasco'], 3, 'Atos 9:3'),
+        ('DIFÍCIL', 'Qual profeta ungiu Davi como rei?', ['Natã', 'Samuel', 'Elias', 'Gade'], 1, '1 Samuel 16:13'),
     ]),
     dict(slug='quiz-011', data='2026-12-31 19:00', titulo='Último quiz do ANO: acerta as 5? 🎉', perguntas=[
         ('FÁCIL', 'Quem tirou o povo hebreu do Egito?', ['Moisés', 'Josué', 'Arão', 'Davi'], 0, 'Êxodo 3:10'),
@@ -37,19 +37,19 @@ QUIZZES = [
         ('MÉDIA', 'Qual irmão de Marta e Maria Jesus ressuscitou?', ['Lázaro', 'Tiago', 'Nicodemos', 'Bartimeu'], 0, 'João 11:43'),
         ('DIFÍCIL', 'Quem subiu numa árvore para conseguir ver Jesus?', ['Bartimeu', 'Nicodemos', 'Zaqueu', 'Mateus'], 2, 'Lucas 19:4'),
     ]),
-    dict(slug='quiz-013', data='2027-01-02 19:00', titulo='Essa difícil ninguém ACERTA! 📖', perguntas=[
-        ('FÁCIL', 'Qual era a profissão de Pedro antes de seguir Jesus?', ['Pescador', 'Carpinteiro', 'Soldado', 'Pastor'], 0, 'Mateus 4:18'),
-        ('FÁCIL', 'Em que rio Jesus foi batizado?', ['Nilo', 'Jordão', 'Eufrates', 'Tigre'], 1, 'Mateus 3:13'),
-        ('MÉDIA', 'O que João Batista comia no deserto?', ['Pão e peixe', 'Maná', 'Gafanhotos e mel', 'Figos e uvas'], 2, 'Mateus 3:4'),
-        ('MÉDIA', 'Qual era o nome da mãe de João Batista?', ['Ana', 'Marta', 'Raquel', 'Isabel'], 3, 'Lucas 1:5'),
-        ('DIFÍCIL', 'Que rei viu uma mão escrevendo na parede?', ['Nabucodonosor', 'Dario', 'Belsazar', 'Ciro'], 2, 'Daniel 5:1'),
+    dict(slug='quiz-019', data='2027-01-02 19:00', titulo='Começou 2027: quantas você ACERTA? 📖', perguntas=[
+        ('FÁCIL', 'De que parte de Adão Deus formou a mulher?', ['Do braço', 'De uma costela', 'Da cabeça', 'Do pé'], 1, 'Gênesis 2:22'),
+        ('FÁCIL', 'Quem tocava harpa para acalmar o rei Saul?', ['Davi', 'Salomão', 'Ezequias', 'Josias'], 0, '1 Samuel 16:23'),
+        ('MÉDIA', 'Quem escreveu o livro do Apocalipse?', ['Paulo', 'Pedro', 'João', 'Lucas'], 2, 'Apocalipse 1:1'),
+        ('MÉDIA', 'Quem virou uma estátua de sal?', ['Sara', 'Raquel', 'A mulher de Noé', 'A mulher de Ló'], 3, 'Gênesis 19:26'),
+        ('DIFÍCIL', 'De que cidade Abraão saiu com o pai, Terá?', ['Babilônia', 'Ur dos caldeus', 'Nínive', 'Jericó'], 1, 'Gênesis 11:31'),
     ]),
-    dict(slug='quiz-014', data='2027-01-03 19:00', titulo='Valendo: quantas você ACERTA? 📖', perguntas=[
-        ('FÁCIL', 'Qual era o nome do irmão de Abel?', ['Sete', 'Caim', 'Enoque', 'Noé'], 1, 'Gênesis 4:2'),
-        ('FÁCIL', 'Que animais Davi pastoreava quando era jovem?', ['Ovelhas', 'Cabras', 'Bois', 'Camelos'], 0, '1 Samuel 16:11'),
-        ('MÉDIA', 'Quem descobriu o segredo da força de Sansão?', ['Jezabel', 'Raabe', 'Dalila', 'Mical'], 2, 'Juízes 16:6'),
-        ('MÉDIA', 'Qual era o nome do pai de João Batista?', ['José', 'Simeão', 'Eli', 'Zacarias'], 3, 'Lucas 1:13'),
-        ('DIFÍCIL', 'Quantos anos Abraão tinha quando Isaque nasceu?', ['75 anos', '90 anos', '100 anos', '120 anos'], 2, 'Gênesis 21:5'),
+    dict(slug='quiz-020', data='2027-01-03 19:00', titulo='A ÚLTIMA vai te surpreender! 📖', perguntas=[
+        ('FÁCIL', 'Que torre os homens tentaram erguer até o céu?', ['Torre de Babel', 'Torre de Davi', 'Torre de Sião', 'Torre de Jericó'], 0, 'Gênesis 11:9'),
+        ('FÁCIL', 'Quem disse: "Eis aqui a serva do Senhor"?', ['Marta', 'Isabel', 'Maria', 'Ana'], 2, 'Lucas 1:38'),
+        ('MÉDIA', 'Com cerca de quantos anos Jesus começou seu ministério?', ['12 anos', '20 anos', '40 anos', '30 anos'], 3, 'Lucas 3:23'),
+        ('MÉDIA', 'Em que jardim Deus colocou Adão e Eva?', ['Getsêmani', 'Éden', 'Babilônia', 'Sião'], 1, 'Gênesis 2:8'),
+        ('DIFÍCIL', 'Além de pregar, qual era o ofício de Paulo?', ['Pescador', 'Carpinteiro', 'Fazedor de tendas', 'Médico'], 2, 'Atos 18:3'),
     ]),
 ]
 
